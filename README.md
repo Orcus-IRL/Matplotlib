@@ -1,3 +1,6 @@
+Not studying this anymore.
+
+
 # Matplotlib Learning Journey
 
 Welcome to my Matplotlib learning repository! This project documents my journey as I learn and experiment with Matplotlib, a powerful plotting library for Python.
